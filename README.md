@@ -1,4 +1,4 @@
-# WebKiosk Clone — Setup & Run Guide
+# WebKiosk – Academic Management System
 
 Stack: **Servlets + JSP + JDBC + MySQL**, running on **Tomcat 9** (uses `javax.servlet`, not `jakarta.servlet` —
 important if you ever add more jars, since Tomcat 10+ switched namespaces and would break this code).
